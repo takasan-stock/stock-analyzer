@@ -1,75 +1,38 @@
 {
-  "run_at": "2026-12-02T15:00:06.475448+09:00",
-  "validation_as_of": "2026-12-03T09:00:00",
+  "run_at": "2026-12-03T19:28:21.904915+09:00",
+  "validation_as_of": "2026-12-04T09:00:00",
   "mode": "VALIDATION_ONLY",
   "side_effects": "NONE",
-  "candidate_count": 7,
+  "candidate_count": 5,
   "short_cover_candidates": 4,
-  "me_entry_candidates": 3,
-  "me_watch_candidates": 3,
+  "me_entry_candidates": 1,
+  "me_watch_candidates": 6,
   "me_watch_tickers": [
     "3402",
-    "2593",
-    "7832"
+    "3382",
+    "6501",
+    "4658",
+    "9766",
+    "6727"
   ],
-  "me_promoted_count": 0,
-  "me_promoted_tickers": [],
+  "me_promoted_count": 1,
+  "me_promoted_tickers": [
+    "2593"
+  ],
   "rows": [
-    {
-      "ticker": "4255",
-      "name": "ＴＨＥＣＯＯ",
-      "source": "ME HUNTER",
-      "signal_key": "ME|PRIORITY",
-      "me_promotion": false,
-      "entry_status": "🟡 WAIT",
-      "entry_score": 0.0,
-      "market_date": "2026-12-02 00:00:00",
-      "opportunity_score": 52.3,
-      "opportunity_rating": "C",
-      "opportunity_action": "WAIT",
-      "opportunity_reason": "ME HUNTER / ME|PRIORITY / 候補品質STRONG / ENTRY条件待ち"
-    },
     {
       "ticker": "7201",
       "name": "日産自動車",
       "source": "SHORT COVER",
       "signal_key": "SC|CONFIRMED",
       "me_promotion": false,
-      "entry_status": "🔴 CANCEL",
-      "entry_score": 15.0,
-      "market_date": "2026-12-02 00:00:00",
-      "opportunity_score": 39.0,
-      "opportunity_rating": "C",
-      "opportunity_action": "AVOID",
-      "opportunity_reason": "SHORT COVER / SC|CONFIRMED / 候補品質STRONG / 初動崩れ"
-    },
-    {
-      "ticker": "4041",
-      "name": "日本曹達",
-      "source": "ME HUNTER",
-      "signal_key": "ME|PRIORITY",
-      "me_promotion": false,
-      "entry_status": "🟡 WAIT",
-      "entry_score": 0.0,
-      "market_date": "2026-12-02 00:00:00",
-      "opportunity_score": 46.1,
-      "opportunity_rating": "C",
-      "opportunity_action": "WAIT",
-      "opportunity_reason": "ME HUNTER / ME|PRIORITY / 候補品質GOOD / ENTRY条件待ち"
-    },
-    {
-      "ticker": "4422",
-      "name": "ＶＡＬＵＥＮＥＸ",
-      "source": "ME HUNTER",
-      "signal_key": "ME|R-READY",
-      "me_promotion": false,
-      "entry_status": "🟡 WAIT",
-      "entry_score": 0.0,
-      "market_date": "2026-12-02 00:00:00",
-      "opportunity_score": 43.3,
-      "opportunity_rating": "C",
-      "opportunity_action": "WAIT",
-      "opportunity_reason": "ME HUNTER / ME|R-READY / ENTRY条件待ち"
+      "entry_status": "🟢 ENTRY READY",
+      "entry_score": 70.0,
+      "market_date": "2026-12-03 00:00:00",
+      "opportunity_score": 86.3,
+      "opportunity_rating": "A+",
+      "opportunity_action": "ENTRY PRIORITY",
+      "opportunity_reason": "SHORT COVER / SC|CONFIRMED / 候補品質STRONG / 寄り後READY"
     },
     {
       "ticker": "4582",
@@ -77,13 +40,27 @@
       "source": "SHORT COVER",
       "signal_key": "SC|CONFIRMED",
       "me_promotion": false,
-      "entry_status": "🔴 CANCEL",
-      "entry_score": 65.0,
-      "market_date": "2026-12-02 00:00:00",
-      "opportunity_score": 39.0,
+      "entry_status": "🟢 ENTRY READY",
+      "entry_score": 95.0,
+      "market_date": "2026-12-03 00:00:00",
+      "opportunity_score": 88.9,
+      "opportunity_rating": "A+",
+      "opportunity_action": "ENTRY PRIORITY",
+      "opportunity_reason": "SHORT COVER / SC|CONFIRMED / 寄り後READY"
+    },
+    {
+      "ticker": "2593",
+      "name": "伊藤園",
+      "source": "ME HUNTER",
+      "signal_key": "ME|R-READY",
+      "me_promotion": true,
+      "entry_status": "🟡 WAIT",
+      "entry_score": 0.0,
+      "market_date": "2026-12-03 00:00:00",
+      "opportunity_score": 38.0,
       "opportunity_rating": "C",
-      "opportunity_action": "AVOID",
-      "opportunity_reason": "SHORT COVER / SC|CONFIRMED / 初動崩れ"
+      "opportunity_action": "WAIT",
+      "opportunity_reason": "ME HUNTER / ME|R-READY / ENTRY条件待ち"
     },
     {
       "ticker": "4588",
@@ -91,13 +68,13 @@
       "source": "SHORT COVER",
       "signal_key": "SC|CONFIRMED",
       "me_promotion": false,
-      "entry_status": "🟡 WAIT",
-      "entry_score": 40.0,
-      "market_date": "2026-12-02 00:00:00",
-      "opportunity_score": 56.1,
-      "opportunity_rating": "C",
-      "opportunity_action": "WAIT",
-      "opportunity_reason": "SHORT COVER / SC|CONFIRMED / ENTRY条件待ち"
+      "entry_status": "🟢 ENTRY READY",
+      "entry_score": 100.0,
+      "market_date": "2026-12-03 00:00:00",
+      "opportunity_score": 87.1,
+      "opportunity_rating": "A+",
+      "opportunity_action": "ENTRY PRIORITY",
+      "opportunity_reason": "SHORT COVER / SC|CONFIRMED / 寄り後READY"
     },
     {
       "ticker": "2492",
@@ -105,13 +82,13 @@
       "source": "SHORT COVER",
       "signal_key": "SC|CONFIRMED",
       "me_promotion": false,
-      "entry_status": "🔴 CANCEL",
-      "entry_score": 30.0,
-      "market_date": "2026-12-02 00:00:00",
-      "opportunity_score": 30.0,
-      "opportunity_rating": "C",
-      "opportunity_action": "AVOID",
-      "opportunity_reason": "SHORT COVER / SC|CONFIRMED / 初動崩れ"
+      "entry_status": "🟡 WAIT",
+      "entry_score": 70.0,
+      "market_date": "2026-12-03 00:00:00",
+      "opportunity_score": 63.0,
+      "opportunity_rating": "B",
+      "opportunity_action": "WAIT",
+      "opportunity_reason": "SHORT COVER / SC|CONFIRMED / ENTRY条件待ち"
     }
   ]
 }
