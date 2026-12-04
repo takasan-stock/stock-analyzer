@@ -1,0 +1,4 @@
+﻿source,candidate_days,entry_ready,entry_ready_rate,entry_confirmed,confirmed_per_ready,weakening,exit_watch,tracked_entries,win_1d,win_3d,win_5d,win_10d,avg_1d,avg_3d,avg_5d,avg_10d,avg_mfe_10d,avg_mae_10d,sample_5d,confidence
+ME HUNTER,1,0,0.0,0,,0,0,0,,,,,,,,,,,0,VERY LOW
+SHORT COVER,3,0,0.0,0,,0,0,0,,,,,,,,,,,0,VERY LOW
+SHORT+ME,0,0,,0,,0,0,0,,,,,,,,,,,0,VERY LOW

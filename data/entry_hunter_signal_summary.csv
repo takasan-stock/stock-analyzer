@@ -1,0 +1,5 @@
+﻿signal_key,candidate_days,entry_ready,entry_ready_rate,tracked_entries,win_5d,avg_5d,avg_10d,avg_mfe_10d,avg_mae_10d,sample_5d,confidence
+ME|R-READY,1,0,0.0,0,,,,,,0,VERY LOW
+SC|CONFIRMED,1,0,0.0,0,,,,,,0,VERY LOW
+SC|EARLY,1,0,0.0,0,,,,,,0,VERY LOW
+SC|OTHER,1,0,0.0,0,,,,,,0,VERY LOW

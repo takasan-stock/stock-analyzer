@@ -1,0 +1,4 @@
+﻿rank,previous_rank,rank_change,rank_trend,ticker,name,opportunity_score,opportunity_rating,opportunity_action,source,signal_key,entry_status,coverage,source_bonus,setup_bonus,trait_bonus,fast_bonus,deep_fcf_rank,deep_fcf_score,deep_fcf_coverage,deep_fcf_confidence,deep_fcf_bonus,adaptive_total,adaptive_breakdown,decision_card,reason,mode
+1,,,NEW,2160,ジーエヌアイグループ,70.6,B+,WATCH,SHORT COVER,SC|CONFIRMED,🟡 WAIT,100,0.0,0.0,0.0,0.0,,,,,0.0,0.0,Source +0.0｜Setup +0.0｜Trait +0.0｜Fast0D +0.0,Short Cover候補｜CONFIRMED｜条件待ち,SHORT COVER / SC|CONFIRMED / ENTRY条件待ち,LIVE
+2,,,NEW,3858,ユビキタスＡＩ,49.6,C,WAIT,SHORT COVER,SC|EARLY,🟡 WAIT,100,0.0,0.0,0.0,0.0,,,,,0.0,0.0,Source +0.0｜Setup +0.0｜Trait +0.0｜Fast0D +0.0,Short Cover候補｜EARLY｜条件待ち,SHORT COVER / SC|EARLY / 候補品質GOOD / ENTRY条件待ち,LIVE
+3,,,NEW,338A,ＺｅｎｍｕＴｅｃｈ,47.8,C,WAIT,SHORT COVER,SC|OTHER,🟡 WAIT,100,0.0,0.0,0.0,0.0,,,,,0.0,0.0,Source +0.0｜Setup +0.0｜Trait +0.0｜Fast0D +0.0,Short Cover候補｜条件待ち,SHORT COVER / SC|OTHER / ENTRY条件待ち,LIVE

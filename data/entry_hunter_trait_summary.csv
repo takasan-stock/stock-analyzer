@@ -1,0 +1,6 @@
+﻿trait_axis,trait_key,candidate_days,entry_ready,entry_ready_rate,tracked_entries,win_5d,avg_5d,avg_10d,avg_mfe_10d,avg_mae_10d,sample_5d,confidence
+MARKET,MARKET|GROWTH,1,0,0.0,0,,,,,,0,VERY LOW
+MARKET,MARKET|PRIME,1,0,0.0,0,,,,,,0,VERY LOW
+MARKET,MARKET|STANDARD,1,0,0.0,0,,,,,,0,VERY LOW
+VOL,VOL|HIGH,2,0,0.0,0,,,,,,0,VERY LOW
+VOL,VOL|MID,1,0,0.0,0,,,,,,0,VERY LOW
