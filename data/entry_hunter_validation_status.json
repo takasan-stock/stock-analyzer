@@ -1,57 +1,21 @@
 {
-  "run_at": "2026-12-05T02:13:49.582917+09:00",
-  "validation_as_of": "2026-12-07T09:00:00",
+  "run_at": "2026-12-08T07:02:40.650890+09:00",
+  "validation_as_of": "2026-12-09T09:00:00",
   "mode": "VALIDATION_ONLY",
   "side_effects": "NONE",
-  "candidate_count": 3,
-  "short_cover_candidates": 3,
+  "candidate_count": 0,
+  "short_cover_candidates": 0,
   "me_entry_candidates": 0,
-  "me_watch_candidates": 0,
-  "me_watch_tickers": [],
+  "me_watch_candidates": 6,
+  "me_watch_tickers": [
+    "2326",
+    "6727",
+    "4395",
+    "4091",
+    "8056",
+    "4260"
+  ],
   "me_promoted_count": 0,
   "me_promoted_tickers": [],
-  "rows": [
-    {
-      "ticker": "3858",
-      "name": "ユビキタスＡＩ",
-      "source": "SHORT COVER",
-      "signal_key": "SC|EARLY",
-      "me_promotion": false,
-      "entry_status": "🟡 WAIT",
-      "entry_score": 0.0,
-      "market_date": "2026-12-03 00:00:00",
-      "opportunity_score": 49.6,
-      "opportunity_rating": "C",
-      "opportunity_action": "WAIT",
-      "opportunity_reason": "SHORT COVER / SC|EARLY / 候補品質GOOD / ENTRY条件待ち"
-    },
-    {
-      "ticker": "2160",
-      "name": "ジーエヌアイグループ",
-      "source": "SHORT COVER",
-      "signal_key": "SC|CONFIRMED",
-      "me_promotion": false,
-      "entry_status": "🟡 WAIT",
-      "entry_score": 30.0,
-      "market_date": "2026-12-04 00:00:00",
-      "opportunity_score": 56.6,
-      "opportunity_rating": "C",
-      "opportunity_action": "WAIT",
-      "opportunity_reason": "SHORT COVER / SC|CONFIRMED / ENTRY条件待ち"
-    },
-    {
-      "ticker": "338A",
-      "name": "ＺｅｎｍｕＴｅｃｈ",
-      "source": "SHORT COVER",
-      "signal_key": "SC|OTHER",
-      "me_promotion": false,
-      "entry_status": "🟡 WAIT",
-      "entry_score": 20.0,
-      "market_date": "2026-12-04 00:00:00",
-      "opportunity_score": 37.8,
-      "opportunity_rating": "C",
-      "opportunity_action": "WAIT",
-      "opportunity_reason": "SHORT COVER / SC|OTHER / ENTRY条件待ち"
-    }
-  ]
+  "rows": []
 }
