@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-07T23:55:39.409423",
+  "run_at": "2026-12-08T21:59:48.168828",
   "status": "🟢 READY",
   "active_version": "v1.0",
   "condition_text": "C50/I0/L70/P40/Q0",
-  "jpx_date": "2026-12-07 00:00:00",
+  "jpx_date": "2026-12-08 00:00:00",
   "jpx_lag": 0,
-  "market_date": "2026-12-07 00:00:00",
+  "market_date": "2026-12-08 00:00:00",
   "market_lag": 0,
   "warnings": [],
   "candidates": 60,
   "priority_count": 5,
-  "new_alerts": 2,
-  "official_alerts": 156,
-  "tracked_alerts": 154
+  "new_alerts": 4,
+  "official_alerts": 160,
+  "tracked_alerts": 156
 }
