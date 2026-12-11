@@ -1,76 +1,32 @@
 {
-  "run_at": "2026-12-10T08:38:23.631027+09:00",
-  "validation_as_of": "2026-12-11T09:00:00",
+  "run_at": "2026-12-11T10:46:44.039571+09:00",
+  "validation_as_of": "2026-12-14T09:00:00",
   "mode": "VALIDATION_ONLY",
   "side_effects": "NONE",
-  "candidate_count": 4,
-  "short_cover_candidates": 4,
-  "me_entry_candidates": 0,
-  "me_watch_candidates": 4,
+  "candidate_count": 1,
+  "short_cover_candidates": 0,
+  "me_entry_candidates": 1,
+  "me_watch_candidates": 2,
   "me_watch_tickers": [
-    "2326",
-    "3932",
     "6727",
-    "3076"
+    "9766"
   ],
   "me_promoted_count": 0,
   "me_promoted_tickers": [],
   "rows": [
     {
-      "ticker": "6522",
-      "name": "アスタリスク",
-      "source": "SHORT COVER",
-      "signal_key": "SC|CONFIRMED",
+      "ticker": "2875",
+      "name": "東洋水産",
+      "source": "ME HUNTER",
+      "signal_key": "ME|PRIORITY",
       "me_promotion": false,
       "entry_status": "🟡 WAIT",
-      "entry_score": 45.0,
-      "market_date": "2026-12-09 00:00:00",
-      "opportunity_score": 63.4,
-      "opportunity_rating": "B",
+      "entry_score": 0.0,
+      "market_date": "2026-12-11 00:00:00",
+      "opportunity_score": 47.1,
+      "opportunity_rating": "C",
       "opportunity_action": "WAIT",
-      "opportunity_reason": "SHORT COVER / SC|CONFIRMED / 候補品質GOOD / ENTRY条件待ち"
-    },
-    {
-      "ticker": "3858",
-      "name": "ユビキタスＡＩ",
-      "source": "SHORT COVER",
-      "signal_key": "SC|CONFIRMED",
-      "me_promotion": false,
-      "entry_status": "🔴 CANCEL",
-      "entry_score": 18.0,
-      "market_date": "2026-12-09 00:00:00",
-      "opportunity_score": 29.2,
-      "opportunity_rating": "C",
-      "opportunity_action": "AVOID",
-      "opportunity_reason": "SHORT COVER / SC|CONFIRMED / 初動崩れ"
-    },
-    {
-      "ticker": "4288",
-      "name": "アズジェント",
-      "source": "SHORT COVER",
-      "signal_key": "SC|CONFIRMED",
-      "me_promotion": false,
-      "entry_status": "🔴 CANCEL",
-      "entry_score": 30.0,
-      "market_date": "2026-12-09 00:00:00",
-      "opportunity_score": 33.6,
-      "opportunity_rating": "C",
-      "opportunity_action": "AVOID",
-      "opportunity_reason": "SHORT COVER / SC|CONFIRMED / 初動崩れ"
-    },
-    {
-      "ticker": "4260",
-      "name": "ハイブリッドテクノロジーズ",
-      "source": "SHORT COVER",
-      "signal_key": "SC|EARLY",
-      "me_promotion": false,
-      "entry_status": "🔴 CANCEL",
-      "entry_score": 15.0,
-      "market_date": "2026-12-09 00:00:00",
-      "opportunity_score": 26.6,
-      "opportunity_rating": "C",
-      "opportunity_action": "AVOID",
-      "opportunity_reason": "SHORT COVER / SC|EARLY / 初動崩れ"
+      "opportunity_reason": "ME HUNTER / ME|PRIORITY / 候補品質GOOD / ENTRY条件待ち"
     }
   ]
 }
