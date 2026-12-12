@@ -1,19 +1,51 @@
 {
-  "run_at": "2026-12-11T10:46:44.039571+09:00",
+  "run_at": "2026-12-12T10:45:34.182123+09:00",
   "validation_as_of": "2026-12-14T09:00:00",
   "mode": "VALIDATION_ONLY",
   "side_effects": "NONE",
-  "candidate_count": 1,
-  "short_cover_candidates": 0,
+  "candidate_count": 4,
+  "short_cover_candidates": 3,
   "me_entry_candidates": 1,
-  "me_watch_candidates": 2,
+  "me_watch_candidates": 6,
   "me_watch_tickers": [
+    "4286",
+    "2216",
     "6727",
+    "9204",
+    "9744",
     "9766"
   ],
   "me_promoted_count": 0,
   "me_promoted_tickers": [],
   "rows": [
+    {
+      "ticker": "2667",
+      "name": "イメージ ワン",
+      "source": "SHORT COVER",
+      "signal_key": "SC|CONFIRMED",
+      "me_promotion": false,
+      "entry_status": "🟡 WAIT",
+      "entry_score": 0.0,
+      "market_date": "2026-12-11 00:00:00",
+      "opportunity_score": 54.0,
+      "opportunity_rating": "C",
+      "opportunity_action": "WAIT",
+      "opportunity_reason": "SHORT COVER / SC|CONFIRMED / 候補品質STRONG / ENTRY条件待ち"
+    },
+    {
+      "ticker": "4598",
+      "name": "Ｄｅｌｔａ－Ｆｌｙ Ｐｈａｒｍａ",
+      "source": "SHORT COVER",
+      "signal_key": "SC|CONFIRMED",
+      "me_promotion": false,
+      "entry_status": "🟡 WAIT",
+      "entry_score": 0.0,
+      "market_date": "2026-12-11 00:00:00",
+      "opportunity_score": 52.3,
+      "opportunity_rating": "C",
+      "opportunity_action": "WAIT",
+      "opportunity_reason": "SHORT COVER / SC|CONFIRMED / 候補品質STRONG / ENTRY条件待ち"
+    },
     {
       "ticker": "2875",
       "name": "東洋水産",
@@ -23,10 +55,24 @@
       "entry_status": "🟡 WAIT",
       "entry_score": 0.0,
       "market_date": "2026-12-11 00:00:00",
-      "opportunity_score": 47.1,
+      "opportunity_score": 47.4,
       "opportunity_rating": "C",
       "opportunity_action": "WAIT",
       "opportunity_reason": "ME HUNTER / ME|PRIORITY / 候補品質GOOD / ENTRY条件待ち"
+    },
+    {
+      "ticker": "3858",
+      "name": "ユビキタスＡＩ",
+      "source": "SHORT COVER",
+      "signal_key": "SC|CONFIRMED",
+      "me_promotion": false,
+      "entry_status": "🟡 WAIT",
+      "entry_score": 0.0,
+      "market_date": "2026-12-11 00:00:00",
+      "opportunity_score": 36.8,
+      "opportunity_rating": "C",
+      "opportunity_action": "WAIT",
+      "opportunity_reason": "SHORT COVER / SC|CONFIRMED / ENTRY条件待ち"
     }
   ]
 }
