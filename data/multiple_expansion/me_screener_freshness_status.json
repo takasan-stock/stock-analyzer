@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-17T04:05:21.413232+09:00",
-  "actual_trade_date": "2026-12-15",
-  "expected_trade_date": "2026-12-16",
+  "checked_at": "2026-12-18T00:16:51.809915+09:00",
+  "actual_trade_date": "2026-12-16",
+  "expected_trade_date": "2026-12-17",
   "stale": true,
   "status": "STALE",
-  "reason": "Latest market data is 2026-12-15; expected completed TSE session is 2026-12-16."
+  "reason": "Latest market data is 2026-12-16; expected completed TSE session is 2026-12-17."
 }

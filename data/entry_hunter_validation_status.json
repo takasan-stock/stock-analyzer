@@ -1,29 +1,14 @@
 {
-  "run_at": "2026-12-17T04:05:23.445833+09:00",
-  "validation_as_of": "2026-12-18T09:00:00",
+  "run_at": "2026-12-18T00:16:53.455160+09:00",
+  "validation_as_of": "2026-12-21T09:00:00",
   "mode": "VALIDATION_ONLY",
   "side_effects": "NONE",
-  "candidate_count": 1,
-  "short_cover_candidates": 1,
+  "candidate_count": 0,
+  "short_cover_candidates": 0,
   "me_entry_candidates": 0,
   "me_watch_candidates": 0,
   "me_watch_tickers": [],
   "me_promoted_count": 0,
   "me_promoted_tickers": [],
-  "rows": [
-    {
-      "ticker": "2667",
-      "name": "イメージ ワン",
-      "source": "SHORT COVER",
-      "signal_key": "SC|EARLY",
-      "me_promotion": false,
-      "entry_status": "🟡 WAIT",
-      "entry_score": 0.0,
-      "market_date": "2026-12-16 00:00:00",
-      "opportunity_score": 51.0,
-      "opportunity_rating": "C",
-      "opportunity_action": "WAIT",
-      "opportunity_reason": "SHORT COVER / SC|EARLY / 候補品質STRONG / ENTRY条件待ち"
-    }
-  ]
+  "rows": []
 }
